@@ -1,0 +1,10 @@
+REAL ESTATE PRICE ANALYSIS — START HERE
+
+1. Extract this ZIP.
+2. Open the RealEstatePriceAnalysis folder in VS Code.
+3. Follow README.md exactly.
+4. The included CSV is synthetic demo data. Replace it with a cited real Kaggle dataset before final submission.
+5. Run the three pipeline commands, then python backend/app.py.
+6. Open http://127.0.0.1:5000 in your browser.
+
+A ready-to-edit PowerPoint is supplied separately.

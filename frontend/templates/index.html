@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real Estate Price Analysis</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header><div><p class="eyebrow">DATA ANALYTICS PROJECT</p><h1>Real Estate Price Analysis</h1>
+<p>Explore how location, area, bedrooms and property type relate to property prices.</p></div></header>
+<main>
+  <section class="cards">
+    <article><span>Total properties</span><strong>{{ "{:,}".format(summary.total) }}</strong></article>
+    <article><span>Average price</span><strong>₹{{ "{:,.0f}".format(summary.avg_price) }}</strong></article>
+    <article><span>Highest price</span><strong>₹{{ "{:,.0f}".format(summary.max_price) }}</strong></article>
+    <article><span>Average area</span><strong>{{ "{:,.0f}".format(summary.avg_area) }} sq ft</strong></article>
+  </section>
+  <section class="panel">
+    <div class="section-head"><div><h2>Explore properties</h2><p>Filter the records by location.</p></div>
+    <form method="get"><select name="location" onchange="this.form.submit()">
+      <option value="">All locations</option>
+      {% for item in locations %}<option value="{{ item.location }}" {% if selected == item.location %}selected{% endif %}>{{ item.location }}</option>{% endfor %}
+    </select></form></div>
+    <p class="insight">Insight: <b>{{ top_location.location }}</b> has the highest average price in this dataset.</p>
+    <div class="table-wrap"><table><thead><tr><th>ID</th><th>Location</th><th>Area (sq ft)</th><th>Bedrooms</th><th>Type</th><th>Price (INR)</th></tr></thead>
+    <tbody>{% for p in properties %}<tr><td>{{ p.property_id }}</td><td>{{ p.location }}</td><td>{{ "{:,.0f}".format(p.area_sqft) }}</td><td>{{ p.bedrooms }}</td><td>{{ p.property_type }}</td><td>₹{{ "{:,.0f}".format(p.price_inr) }}</td></tr>{% endfor %}</tbody></table></div>
+  </section>
+  <section class="panel"><h2>Data visualizations</h2><p>Charts are generated with Matplotlib and Seaborn from the SQLite dataset.</p>
+    <div class="charts">
+      <figure><img src="{{ url_for('static', filename='charts/price_vs_area.png') }}"><figcaption>Price vs area</figcaption></figure>
+      <figure><img src="{{ url_for('static', filename='charts/price_by_location.png') }}"><figcaption>Average price by location</figcaption></figure>
+      <figure><img src="{{ url_for('static', filename='charts/price_by_bedrooms.png') }}"><figcaption>Price by bedrooms</figcaption></figure>
+      <figure><img src="{{ url_for('static', filename='charts/price_by_type.png') }}"><figcaption>Average price by property type</figcaption></figure>
+    </div>
+  </section>
+</main>
+<footer>Academic demonstration dashboard · Prices shown in Indian Rupees (INR)</footer>
+</body></html>

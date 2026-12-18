@@ -1,0 +1,503 @@
+property_id,location,area_sqft,bedrooms,bathrooms,property_type,price_inr
+RE0001,Whitefield,1465.0,4,5,Apartment,7365025
+RE0002,Marathahalli,1017.0,2,3,Independent House,6055532
+RE0003,Marathahalli,1177.0,4,4,Villa,9022856
+RE0004,HSR Layout,747.0,2,1,Apartment,5160552
+RE0005,Electronic City,1663.0,4,5,Apartment,7755667
+RE0006,JP Nagar,,3,2,Apartment,7958227
+RE0007,Yelahanka,934.0,2,2,Villa,5362439
+RE0008,JP Nagar,797.0,1,1,Apartment,4524259
+RE0009,Yelahanka,658.0,2,2,Independent House,3419133
+RE0010,HSR Layout,1241.0,4,5,Apartment,8086500
+RE0011,JP Nagar,1271.0,3,2,Apartment,7803631
+RE0012,Sarjapur Road,881.0,2,3,Apartment,3954496
+RE0013, whitefield ,443.0,1,1,Apartment,2955466
+RE0014,Marathahalli,1483.0,3,3,Apartment,8131995
+RE0015,Yelahanka,614.0,1,1,Apartment,2260112
+RE0016,JP Nagar,1440.0,3,3,Apartment,9006000
+RE0017,Yelahanka,1341.0,3,3,Apartment,5241580
+RE0018,Whitefield,1354.0,3,2,Independent House,8204636
+RE0019,Yelahanka,1429.0,3,2,Independent House,6748124
+RE0020,Indiranagar,542.0,1,1,Apartment,4723496
+RE0021,Sarjapur Road,991.0,3,4,Independent House,6098756
+RE0022,Sarjapur Road,1063.0,2,2,Apartment,5806015
+RE0023,Electronic City,1332.0,3,3,Apartment,5167795
+RE0024,HSR Layout,927.0,2,3,Independent House,7165021
+RE0025,Electronic City,720.0,2,2,Apartment,2600263
+RE0026,Electronic City,1299.0,4,4,apartment,5789269
+RE0027,JP Nagar,986.0,1,1,Villa,7413848
+RE0028,Sarjapur Road,723.0,2,1,Villa,4342809
+RE0029,Sarjapur Road,1324.0,2,2,Apartment,6529914
+RE0030,JP Nagar,975.0,2,2,Apartment,4848113
+RE0031,Sarjapur Road,1083.0,2,3,Villa,77821140
+RE0032,Indiranagar,1267.0,4,4,Apartment,11715364
+RE0033,Sarjapur Road,652.0,1,1,Villa,4274522
+RE0034,Marathahalli,1502.0,3,3,Independent House,10427928
+RE0035,Indiranagar,1132.0,2,2,Apartment,8404517
+RE0036,Marathahalli,613.0,2,1,Apartment,3503703
+RE0037,JP Nagar,1270.0,4,5,Villa,11054761
+RE0038,Sarjapur Road,1330.0,4,4,Apartment,6647782
+RE0039,Whitefield,1843.0,6,7,Apartment,10032937
+RE0040,Indiranagar,685.0,1,1,Apartment,5723994
+RE0041,Sarjapur Road,1081.0,3,4,Apartment,5181129
+RE0042,Sarjapur Road,350.0,1,1,Apartment,1757858
+RE0043,JP Nagar,1009.0,3,3,Apartment,6244600
+RE0044,JP Nagar,1355.0,3,2,Apartment,7523466
+RE0045,Electronic City,1711.0,4,4,Apartment,8251346
+RE0046,HSR Layout,1224.0,2,1,Apartment,7455145
+RE0047,Indiranagar,1938.0,4,4,Villa,24393173
+RE0048,HSR Layout,1282.0,4,4,Independent House,11119246
+RE0049,Sarjapur Road,1081.0,2,3,Apartment,5857785
+RE0050,JP Nagar,781.0,2,2,Apartment,4810989
+RE0051,Sarjapur Road,609.0,1,1,Apartment,3147442
+RE0052,Yelahanka,995.0,3,2,Apartment,4769544
+RE0053,Sarjapur Road,1476.0,4,4,Apartment,7420955
+RE0054,Marathahalli,1049.0,2,1,Apartment,5189534
+RE0055,JP Nagar,1575.0,4,3,Apartment,9081036
+RE0056,Yelahanka,846.0,2,2,Independent House,3738722
+RE0057,Yelahanka,1810.0,5,4,Apartment,7609840
+RE0058,Whitefield,682.0,3,3,Apartment,3277743
+RE0059,HSR Layout,1539.0,4,5,Apartment,12329538
+RE0060,Sarjapur Road,1172.0,2,3,Independent House,5924433
+RE0061,JP Nagar,1768.0,2,2,Apartment,9693494
+RE0062,Indiranagar,993.0,1,1,Apartment,7601597
+RE0063,Marathahalli,1512.0,3,2,Apartment,8171046
+RE0064,Electronic City,1696.0,4,4,Apartment,7362180
+RE0065,JP Nagar,1882.0,5,5,Apartment,12626240
+RE0066,Marathahalli,857.0,3,3,Apartment,4421049
+RE0067,Marathahalli,1179.0,4,4,Independent House,6839368
+RE0068,Marathahalli,489.0,1,1,Apartment,2829998
+RE0069,Electronic City,1417.0,3,4,Apartment,6641551
+RE0070,Whitefield,868.0,2,2,Apartment,4609458
+RE0071,Whitefield,1277.0,3,3,Apartment,7421341
+RE0072,Marathahalli,901.0,3,3,Apartment,4541522
+RE0073,Indiranagar,1505.0,3,2,Apartment,13155081
+RE0074,Indiranagar,1248.0,3,3,Villa,13647856
+RE0075,Marathahalli,1311.0,4,4,Apartment,7434167
+RE0076,Indiranagar,837.0,1,1,Independent House,7838713
+RE0077,Marathahalli,1708.0,5,5,Apartment,11299372
+RE0078,HSR Layout,1063.0,1,1,Independent House,7853977
+RE0079,Whitefield,1700.0,3,3,Apartment,8727061
+RE0080,Yelahanka,1334.0,4,4,Apartment,6544793
+RE0081,Marathahalli,1172.0,2,1,Villa,9230372
+RE0082,Whitefield,871.0,2,1,Villa,5518938
+RE0083,Indiranagar,854.0,2,3,Apartment,7393921
+RE0084,JP Nagar,1368.0,3,2,Villa,9461051
+RE0085,Electronic City,605.0,1,1,Apartment,2586684
+RE0086,Electronic City,1030.0,3,2,Independent House,5106844
+RE0087,JP Nagar,826.0,3,4,Apartment,4981233
+RE0088,Whitefield,528.0,1,2,Apartment,2510908
+RE0089,Whitefield,569.0,2,2,Villa,4130497
+RE0090,Whitefield,381.0,2,1,Villa,2414995
+RE0091,JP Nagar,875.0,2,1,Villa,6893299
+RE0092,JP Nagar,1704.0,4,4,Apartment,10490453
+RE0093,Marathahalli,1618.0,4,4,Apartment,9338355
+RE0094,Indiranagar,2022.0,5,5,Apartment,17099448
+RE0095,Whitefield,1289.0,3,3,Apartment,6819134
+RE0096,Electronic City,350.0,1,1,Apartment,1217874
+RE0097,Sarjapur Road,1614.0,3,3,Apartment,8429173
+RE0098,Marathahalli,1227.0,3,3,Apartment,7324600
+RE0099,Sarjapur Road,1152.0,5,5,Apartment,6339892
+RE0100,JP Nagar,1393.0,3,3,Villa,11040870
+RE0101,Sarjapur Road,792.0,2,3,Apartment,4266553
+RE0102,JP Nagar,1340.0,3,2,Apartment,7465386
+RE0103,Whitefield,350.0,1,1,Apartment,1708995
+RE0104,Indiranagar,518.0,1,1,Apartment,4510844
+RE0105,Whitefield,914.0,2,3,Independent House,5623103
+RE0106,JP Nagar,1113.0,3,3,Apartment,6542303
+RE0107,HSR Layout,1527.0,5,4,Apartment,11444203
+RE0108,Electronic City,1069.0,4,5,Villa,6126263
+RE0109,Sarjapur Road,1258.0,4,3,Independent House,6834317
+RE0110,Sarjapur Road,1339.0,2,1,Villa,8510223
+RE0111,Electronic City,350.0,1,1,Apartment,1288975
+RE0112,JP Nagar,1074.0,2,3,Apartment,6458172
+RE0113,Marathahalli,1446.0,4,3,Apartment,9042011
+RE0114,Sarjapur Road,2004.0,5,5,Independent House,13567655
+RE0115,Sarjapur Road,627.0,1,1,Independent House,3279484
+RE0116,Yelahanka,828.0,3,4,Apartment,3390700
+RE0117,Sarjapur Road,1380.0,3,2,Villa,9807466
+RE0118,Marathahalli,772.0,2,1,Apartment,4653553
+RE0119,JP Nagar,1043.0,3,3,Apartment,6427305
+RE0120,Sarjapur Road,699.0,2,3,Independent House,4111475
+RE0121,JP Nagar,1248.0,4,4,Apartment,8445388
+RE0122,Electronic City,456.0,1,1,Independent House,2147574
+RE0123,Yelahanka,1251.0,1,1,Villa,6830339
+RE0124,Whitefield,886.0,2,3,Apartment,5119407
+RE0125,HSR Layout,442.0,1,2,Apartment,2575868
+RE0126,Yelahanka,1337.0,2,2,Independent House,6799207
+RE0127,HSR Layout,892.0,3,4,Apartment,6725843
+RE0128,HSR Layout,889.0,2,1,Apartment,5800846
+RE0129,Indiranagar,712.0,1,2,Apartment,5355159
+RE0130,JP Nagar,350.0,1,2,Apartment,1799510
+RE0131,Marathahalli,1393.0,4,5,Apartment,8457450
+RE0132,HSR Layout,1222.0,3,4,Villa,10389685
+RE0133,Whitefield,616.0,1,1,Villa,4081549
+RE0134,HSR Layout,1076.0,4,5,Apartment,6872281
+RE0135,Sarjapur Road,785.0,2,1,Apartment,3745365
+RE0136,HSR Layout,1142.0,2,2,Villa,9760127
+RE0137,Sarjapur Road,471.0,1,2,Apartment,2273113
+RE0138,Yelahanka,1264.0,2,2,Apartment,5068163
+RE0139,Sarjapur Road,2150.0,5,5,Apartment,12651554
+RE0140,Marathahalli,1412.0,4,5,Apartment,8485733
+RE0141,Sarjapur Road,967.0,2,3,Villa,6581401
+RE0142,Sarjapur Road,971.0,3,2,Apartment,4906257
+RE0143,Electronic City,802.0,1,1,Villa,3989894
+RE0144,Marathahalli,1065.0,3,2,Apartment,5270546
+RE0145,JP Nagar,1590.0,3,2,Apartment,8611253
+RE0146,Yelahanka,1421.0,3,3,Apartment,5694373
+RE0147,HSR Layout,1061.0,1,2,Apartment,6564560
+RE0148,HSR Layout,720.0,2,2,Independent House,5156044
+RE0149,Marathahalli,762.0,3,2,Apartment,4066489
+RE0150,Electronic City,679.0,2,3,Apartment,2527130
+RE0151,Marathahalli,1266.0,3,2,Apartment,6506270
+RE0152,JP Nagar,350.0,2,1,Apartment,2009439
+RE0153,Electronic City,1191.0,4,4,Independent House,5990450
+RE0154,HSR Layout,774.0,2,1,Independent House,6402908
+RE0155,Marathahalli,1899.0,5,5,Apartment,12175098
+RE0156,Electronic City,1335.0,4,4,Independent House,6382021
+RE0157,Indiranagar,1293.0,2,2,Apartment,9220582
+RE0158,Indiranagar,1856.0,6,5,Independent House,18322513
+RE0159,Whitefield,1155.0,3,4,Apartment,6547371
+RE0160,Whitefield,602.0,1,1,Apartment,2670857
+RE0161,Marathahalli,1154.0,3,4,Apartment,7037476
+RE0162,HSR Layout,1086.0,2,2,Apartment,7435452
+RE0163,Electronic City,399.0,1,1,Apartment,1606880
+RE0164,Electronic City,1166.0,2,1,Independent House,5394195
+RE0165,Marathahalli,1690.0,5,5,Apartment,10698261
+RE0166,Indiranagar,1241.0,3,4,Apartment,11170471
+RE0167,Sarjapur Road,886.0,2,2,Apartment,4283840
+RE0168,Electronic City,671.0,1,1,Apartment,2442178
+RE0169,Yelahanka,661.0,1,2,Villa,3904502
+RE0170,Indiranagar,1100.0,4,5,Apartment,10082228
+RE0171,Marathahalli,676.0,1,2,Apartment,3830724
+RE0172,JP Nagar,1749.0,6,7,Apartment,9918594
+RE0173,Electronic City,1886.0,4,5,Apartment,8010399
+RE0174,Indiranagar,1507.0,3,3,Apartment,12954269
+RE0175,Marathahalli,1531.0,4,5,Apartment,8585631
+RE0176,JP Nagar,1328.0,2,1,Apartment,8343502
+RE0177,Indiranagar,1125.0,3,2,Apartment,8911193
+RE0178,HSR Layout,979.0,2,1,Apartment,6156919
+RE0179,Electronic City,1454.0,3,2,Apartment,6127496
+RE0180,Yelahanka,1057.0,2,1,Apartment,4954047
+RE0181,JP Nagar,683.0,1,2,Villa,4487079
+RE0182,HSR Layout,968.0,1,1,Apartment,6786089
+RE0183,Indiranagar,978.0,2,2,Apartment,7252680
+RE0184,Whitefield,787.0,2,3,Apartment,3981141
+RE0185,JP Nagar,1088.0,4,4,Independent House,8167375
+RE0186,HSR Layout,613.0,1,1,Villa,5802381
+RE0187,Marathahalli,1383.0,3,2,Apartment,8107905
+RE0188,Electronic City,745.0,2,3,Independent House,3188379
+RE0189,Sarjapur Road,785.0,2,1,Apartment,4166182
+RE0190,Sarjapur Road,1078.0,3,3,Apartment,5449097
+RE0191,Sarjapur Road,1338.0,4,3,Apartment,7909075
+RE0192,Electronic City,666.0,1,1,Apartment,2313527
+RE0193,HSR Layout,1522.0,4,3,Villa,14578585
+RE0194,Yelahanka,1291.0,1,1,Apartment,5761441
+RE0195,JP Nagar,1339.0,3,3,Apartment,7513311
+RE0196,Marathahalli,946.0,4,3,Apartment,5788535
+RE0197,Indiranagar,1205.0,2,3,Apartment,10098397
+RE0198,JP Nagar,1042.0,2,1,Villa,7857095
+RE0199,JP Nagar,1105.0,3,2,Apartment,7132370
+RE0200,Indiranagar,1613.0,3,3,Independent House,15521472
+RE0201,Whitefield,507.0,1,1,Villa,3604662
+RE0202,Yelahanka,560.0,2,3,Apartment,2548792
+RE0203,Sarjapur Road,947.0,3,4,Apartment,5407858
+RE0204,Indiranagar,1103.0,3,3,Independent House,10923266
+RE0205,Marathahalli,1495.0,3,3,Villa,10803113
+RE0206,Indiranagar,1151.0,3,3,Apartment,10051815
+RE0207,Electronic City,1309.0,2,2,Apartment,4934746
+RE0208,Electronic City,711.0,1,2,Independent House,2843609
+RE0209,JP Nagar,1410.0,4,4,Apartment,9384384
+RE0210,Indiranagar,350.0,1,1,Apartment,2810780
+RE0211,Indiranagar,1589.0,5,5,Apartment,13867923
+RE0212,HSR Layout,928.0,2,2,Apartment,6377864
+RE0213,Sarjapur Road,1434.0,3,3,Villa,10057789
+RE0214,Indiranagar,829.0,1,1,Apartment,7145333
+RE0215,Yelahanka,1333.0,2,3,Independent House,6819028
+RE0216,Electronic City,571.0,3,4,Apartment,2495805
+RE0217,Indiranagar,1336.0,3,3,Apartment,10417432
+RE0218,Indiranagar,879.0,2,3,Independent House,7649510
+RE0219,HSR Layout,1117.0,2,3,Independent House,7568556
+RE0220,Whitefield,766.0,2,2,Villa,5300425
+RE0221,HSR Layout,1752.0,4,4,Villa,15404527
+RE0222,Marathahalli,1196.0,2,3,Apartment,5816196
+RE0223,Indiranagar,1033.0,2,3,Apartment,8369205
+RE0224,Sarjapur Road,874.0,3,3,Apartment,4038787
+RE0225,Indiranagar,1671.0,5,5,Villa,19813901
+RE0226,Electronic City,689.0,2,1,Apartment,3040591
+RE0227,Yelahanka,1502.0,5,6,Apartment,7645622
+RE0228,Electronic City,1192.0,3,3,Villa,6107004
+RE0229,Sarjapur Road,734.0,2,1,Apartment,3191315
+RE0230,Whitefield,1072.0,2,2,Independent House,6778892
+RE0231,Sarjapur Road,350.0,1,1,Apartment,1693071
+RE0232,HSR Layout,1080.0,4,5,Apartment,7263732
+RE0233,Sarjapur Road,1151.0,4,5,Apartment,5913460
+RE0234,HSR Layout,1156.0,3,2,Apartment,7179184
+RE0235,Sarjapur Road,1582.0,4,3,Apartment,9429120
+RE0236,JP Nagar,1443.0,3,2,Apartment,9215969
+RE0237,Yelahanka,554.0,1,2,Independent House,2665511
+RE0238,Yelahanka,736.0,1,1,Independent House,3687436
+RE0239,Sarjapur Road,997.0,1,1,Apartment,4760156
+RE0240,Marathahalli,1114.0,1,1,Apartment,5874669
+RE0241,Electronic City,1325.0,2,2,Apartment,5487186
+RE0242,Indiranagar,1145.0,2,2,Apartment,10185051
+RE0243,JP Nagar,1090.0,4,4,Apartment,6543541
+RE0244,JP Nagar,1962.0,6,7,Apartment,11667738
+RE0245,Sarjapur Road,705.0,1,1,Apartment,3312691
+RE0246,Marathahalli,876.0,1,1,Apartment,4392671
+RE0247,Electronic City,1274.0,4,3,Apartment,5149475
+RE0248,JP Nagar,350.0,1,2,Villa,2327232
+RE0249,HSR Layout,1706.0,4,4,Apartment,13182165
+RE0250,Indiranagar,771.0,2,2,Villa,8061937
+RE0251,HSR Layout,1387.0,3,4,Apartment,10746098
+RE0252,Sarjapur Road,350.0,1,1,Apartment,1634083
+RE0253,JP Nagar,1389.0,4,4,Apartment,7560586
+RE0254,JP Nagar,1857.0,4,5,Apartment,11023687
+RE0255,JP Nagar,390.0,1,1,Villa,2745809
+RE0256,Sarjapur Road,815.0,2,2,Apartment,4100984
+RE0257,Sarjapur Road,1133.0,4,4,Apartment,5518783
+RE0258,Marathahalli,1484.0,3,3,Apartment,8793176
+RE0259,Marathahalli,1428.0,4,4,Independent House,9598769
+RE0260,Yelahanka,992.0,3,2,Villa,6056456
+RE0261,Yelahanka,1830.0,5,4,Apartment,7644948
+RE0262,Sarjapur Road,350.0,1,1,Independent House,1647016
+RE0263,Marathahalli,1140.0,4,5,Apartment,6672208
+RE0264,Whitefield,984.0,1,1,Apartment,5007442
+RE0265,Electronic City,872.0,1,2,Villa,4739239
+RE0266,Yelahanka,350.0,1,2,Apartment,1440801
+RE0267,Electronic City,731.0,3,3,Villa,4028815
+RE0268,Electronic City,1487.0,3,3,Apartment,5937110
+RE0269,Indiranagar,1064.0,3,3,Independent House,9900543
+RE0270,HSR Layout,914.0,2,2,Apartment,6294555
+RE0271,Electronic City,1273.0,2,1,Apartment,4723923
+RE0272,Marathahalli,698.0,2,1,Apartment,3668386
+RE0273,Electronic City,1346.0,4,5,Villa,8657738
+RE0274,Yelahanka,1329.0,3,3,Apartment,5945257
+RE0275,Sarjapur Road,1287.0,2,3,Villa,8200555
+RE0276,Marathahalli,1386.0,2,3,Apartment,6750677
+RE0277,Sarjapur Road,1345.0,3,2,Independent House,8541107
+RE0278,JP Nagar,991.0,3,3,Apartment,6464080
+RE0279,Sarjapur Road,1308.0,2,2,Apartment,5838445
+RE0280,Indiranagar,513.0,2,3,Independent House,5050234
+RE0281,Sarjapur Road,1303.0,3,4,Apartment,6767862
+RE0282,Yelahanka,1664.0,2,3,Villa,9522145
+RE0283,JP Nagar,1189.0,4,4,Apartment,6425780
+RE0284,Marathahalli,867.0,3,4,Apartment,4271704
+RE0285,Sarjapur Road,1932.0,5,4,Apartment,10640480
+RE0286,Indiranagar,1646.0,4,5,Villa,17600075
+RE0287,Yelahanka,1441.0,4,3,Apartment,6668581
+RE0288,Indiranagar,974.0,4,4,Apartment,9206655
+RE0289,Marathahalli,792.0,4,5,Apartment,4491051
+RE0290,Marathahalli,1058.0,2,3,Apartment,5245628
+RE0291,Marathahalli,767.0,2,2,Apartment,3849908
+RE0292,JP Nagar,1036.0,2,2,Apartment,5276085
+RE0293,Marathahalli,1114.0,2,2,Apartment,6734506
+RE0294,Whitefield,870.0,2,2,Apartment,4651754
+RE0295,Electronic City,1271.0,5,4,Apartment,5680811
+RE0296,HSR Layout,1013.0,3,4,Apartment,7271935
+RE0297,Indiranagar,1102.0,4,5,Apartment,9862795
+RE0298,Sarjapur Road,1554.0,3,3,Apartment,7728759
+RE0299,Marathahalli,1166.0,2,2,Independent House,6959027
+RE0300,Marathahalli,1195.0,4,3,Independent House,7951810
+RE0301,Whitefield,1081.0,4,4,Villa,9086177
+RE0302,JP Nagar,1338.0,4,3,Apartment,8849902
+RE0303,Indiranagar,810.0,3,4,Independent House,7564935
+RE0304,JP Nagar,891.0,2,1,Apartment,5091723
+RE0305,JP Nagar,686.0,2,2,Apartment,4110689
+RE0306,Whitefield,912.0,2,3,Apartment,4601089
+RE0307,Electronic City,1359.0,1,1,Apartment,5680593
+RE0308,Electronic City,1178.0,3,3,Apartment,4726328
+RE0309,JP Nagar,1238.0,2,2,Apartment,6983776
+RE0310,Indiranagar,617.0,1,1,Independent House,5925465
+RE0311,JP Nagar,1603.0,5,6,Independent House,9848482
+RE0312,Marathahalli,1383.0,3,3,Apartment,7804916
+RE0313,Indiranagar,747.0,2,3,Apartment,6574490
+RE0314,JP Nagar,1040.0,3,4,Independent House,6637873
+RE0315,Indiranagar,1050.0,1,1,Apartment,8324009
+RE0316,Marathahalli,491.0,1,1,Apartment,2835491
+RE0317,JP Nagar,886.0,1,1,Independent House,4968381
+RE0318,Electronic City,985.0,2,3,Apartment,4192629
+RE0319,Yelahanka,883.0,1,2,Apartment,3437676
+RE0320,Whitefield,1160.0,3,3,Apartment,6698633
+RE0321,Marathahalli,619.0,1,1,Independent House,3664914
+RE0322,Sarjapur Road,1649.0,4,5,Apartment,9435249
+RE0323,JP Nagar,469.0,1,1,Apartment,2356703
+RE0324,Electronic City,567.0,1,1,Apartment,2309281
+RE0325,Indiranagar,1340.0,3,3,Villa,16763481
+RE0326,Whitefield,1126.0,4,3,Independent House,6996227
+RE0327,Electronic City,1720.0,4,3,Apartment,8054484
+RE0328,Electronic City,1271.0,3,4,Independent House,5639331
+RE0329,Sarjapur Road,1373.0,6,5,Villa,11395322
+RE0330,Indiranagar,1392.0,3,3,Apartment,12491553
+RE0331,Electronic City,1625.0,2,1,Villa,8336532
+RE0332,Marathahalli,637.0,1,1,Independent House,3945534
+RE0333,Marathahalli,1605.0,2,1,Independent House,9534609
+RE0334,Whitefield,532.0,2,3,Apartment,2952684
+RE0335,Marathahalli,523.0,1,1,Apartment,2720228
+RE0336,Marathahalli,858.0,2,2,Apartment,4327447
+RE0337,JP Nagar,1050.0,1,1,Apartment,6138862
+RE0338,HSR Layout,1204.0,5,6,Independent House,9600661
+RE0339,Sarjapur Road,1650.0,3,3,Apartment,8293659
+RE0340,Marathahalli,856.0,2,3,Apartment,5157803
+RE0341,HSR Layout,1054.0,1,2,Apartment,6983750
+RE0342,Sarjapur Road,1032.0,1,1,Independent House,5829472
+RE0343,Sarjapur Road,881.0,3,3,Apartment,4938133
+RE0344,JP Nagar,1516.0,3,2,Apartment,9405992
+RE0345,Marathahalli,926.0,1,1,Independent House,5429134
+RE0346,HSR Layout,420.0,1,2,Apartment,3020397
+RE0347,HSR Layout,350.0,1,1,Apartment,2245891
+RE0348,Whitefield,1580.0,4,4,Apartment,9520239
+RE0349,Whitefield,1102.0,2,2,Apartment,6336236
+RE0350,Indiranagar,1404.0,2,3,Apartment,10212911
+RE0351,Electronic City,1957.0,5,4,Apartment,8009147
+RE0352,Marathahalli,1180.0,3,4,Apartment,7198968
+RE0353,Sarjapur Road,544.0,1,1,Apartment,2506468
+RE0354,Electronic City,805.0,2,2,Apartment,2998594
+RE0355,JP Nagar,599.0,2,1,Independent House,4122208
+RE0356,Yelahanka,943.0,3,2,Independent House,4904515
+RE0357,Indiranagar,912.0,3,4,Apartment,7749286
+RE0358,Sarjapur Road,717.0,2,2,Apartment,3731069
+RE0359,Marathahalli,705.0,1,1,Independent House,4008676
+RE0360,HSR Layout,764.0,4,3,Apartment,5110682
+RE0361,JP Nagar,1180.0,2,3,Apartment,6658679
+RE0362,Whitefield,584.0,2,2,Villa,4224717
+RE0363,Yelahanka,1190.0,1,1,Apartment,5437249
+RE0364,Sarjapur Road,1615.0,2,2,Apartment,7381507
+RE0365,HSR Layout,1146.0,3,2,Apartment,8465622
+RE0366,Marathahalli,1012.0,2,2,Apartment,6045062
+RE0367,Yelahanka,1335.0,3,2,Apartment,5791898
+RE0368,Sarjapur Road,1350.0,3,4,Apartment,7378842
+RE0369,HSR Layout,350.0,1,2,Villa,2860709
+RE0370,Indiranagar,1429.0,4,4,Apartment,12468090
+RE0371,Sarjapur Road,1473.0,4,4,Independent House,8826126
+RE0372,Indiranagar,1511.0,5,6,Apartment,15156576
+RE0373,Yelahanka,1174.0,2,3,Independent House,5700956
+RE0374,Whitefield,1242.0,3,3,Apartment,7134264
+RE0375,JP Nagar,1154.0,3,3,Apartment,7329029
+RE0376,Yelahanka,1163.0,2,2,Apartment,4390176
+RE0377,Yelahanka,1247.0,3,3,Apartment,4932269
+RE0378,Whitefield,1079.0,3,2,Apartment,5335921
+RE0379,Marathahalli,694.0,3,3,Apartment,4157581
+RE0380,Indiranagar,1062.0,3,4,Apartment,9013227
+RE0381,Indiranagar,914.0,2,1,Apartment,7586790
+RE0382,Yelahanka,1456.0,5,6,Apartment,6653884
+RE0383,Indiranagar,1747.0,4,3,Apartment,13327948
+RE0384,Sarjapur Road,703.0,2,2,Apartment,3759779
+RE0385,Electronic City,821.0,1,1,Apartment,3025093
+RE0386,Electronic City,498.0,2,1,Apartment,1866713
+RE0387,Electronic City,1599.0,4,5,Villa,8285996
+RE0388,Sarjapur Road,1163.0,3,4,Villa,9011283
+RE0389,Electronic City,1364.0,4,5,Villa,8730324
+RE0390,Whitefield,891.0,3,3,Apartment,4404036
+RE0391,Indiranagar,1581.0,2,2,Apartment,12718867
+RE0392,Indiranagar,905.0,1,1,Apartment,6843647
+RE0393,Yelahanka,980.0,2,1,Apartment,4444222
+RE0394,Whitefield,1136.0,2,1,Independent House,6221911
+RE0395,Marathahalli,1189.0,2,2,Villa,9687548
+RE0396,Marathahalli,834.0,1,1,Apartment,3870071
+RE0397,HSR Layout,1253.0,1,1,Independent House,9837926
+RE0398,Indiranagar,1531.0,3,3,Independent House,14915143
+RE0399,Electronic City,880.0,2,1,Villa,4424240
+RE0400,Electronic City,1250.0,3,3,Apartment,5196389
+RE0401,Indiranagar,1021.0,2,2,Apartment,8505735
+RE0402,Sarjapur Road,354.0,1,1,Apartment,1589799
+RE0403,Sarjapur Road,914.0,2,2,Apartment,4572097
+RE0404,Electronic City,1233.0,2,2,Apartment,4927633
+RE0405,Indiranagar,1379.0,3,2,Independent House,13275155
+RE0406,Electronic City,1277.0,3,4,Apartment,5962762
+RE0407,Yelahanka,870.0,2,3,Apartment,3400611
+RE0408,JP Nagar,1110.0,2,2,Villa,9178563
+RE0409,Marathahalli,1896.0,5,5,Apartment,10241974
+RE0410,Electronic City,1216.0,3,2,Villa,6220671
+RE0411,Marathahalli,1156.0,2,2,Villa,7896419
+RE0412,Yelahanka,531.0,2,2,Independent House,2773927
+RE0413,JP Nagar,1699.0,4,4,Apartment,9753643
+RE0414,Electronic City,1459.0,3,2,Apartment,5667485
+RE0415,Marathahalli,1537.0,4,4,Apartment,9329776
+RE0416,HSR Layout,732.0,2,2,Apartment,4547985
+RE0417,Whitefield,1472.0,2,3,Apartment,6973040
+RE0418,Yelahanka,1172.0,3,2,Independent House,6454711
+RE0419,Electronic City,690.0,1,1,Independent House,2920066
+RE0420,Marathahalli,1020.0,2,1,Apartment,5644918
+RE0421,Sarjapur Road,1067.0,2,1,Villa,6454495
+RE0422,JP Nagar,1173.0,2,1,Apartment,6420608
+RE0423,HSR Layout,765.0,2,2,Apartment,4512904
+RE0424,Electronic City,1579.0,4,3,Independent House,7721533
+RE0425,JP Nagar,1346.0,3,3,Apartment,8536196
+RE0426,HSR Layout,1189.0,3,4,Apartment,7839703
+RE0427,Whitefield,1798.0,4,5,Apartment,9036856
+RE0428,Sarjapur Road,1032.0,2,2,Apartment,5254094
+RE0429,Marathahalli,1238.0,3,4,Apartment,6112112
+RE0430,Indiranagar,1355.0,3,3,Apartment,12432238
+RE0431,Electronic City,1474.0,4,4,Villa,8684610
+RE0432,Whitefield,1138.0,3,3,Apartment,5928618
+RE0433,Marathahalli,1598.0,4,4,Apartment,10279343
+RE0434,Whitefield,814.0,2,3,Villa,5780651
+RE0435,Marathahalli,1678.0,4,3,Independent House,11981059
+RE0436,Yelahanka,847.0,1,1,Apartment,3587890
+RE0437,Electronic City,1203.0,3,4,Apartment,5281095
+RE0438,HSR Layout,1244.0,3,2,Villa,11115993
+RE0439,Whitefield,837.0,2,2,Independent House,4416652
+RE0440,Indiranagar,1696.0,4,5,Apartment,16244195
+RE0441,Yelahanka,432.0,1,1,Apartment,1704126
+RE0442,Sarjapur Road,1024.0,1,1,Apartment,5392086
+RE0443,JP Nagar,1363.0,4,4,Independent House,9571702
+RE0444,Whitefield,367.0,1,1,Apartment,1965230
+RE0445,HSR Layout,953.0,4,5,Apartment,6884200
+RE0446,HSR Layout,730.0,2,2,Apartment,4744601
+RE0447,Electronic City,1155.0,3,2,Apartment,4685467
+RE0448,Indiranagar,1188.0,3,3,Independent House,12448836
+RE0449,Sarjapur Road,1333.0,4,4,Villa,9391018
+RE0450,Yelahanka,1692.0,5,5,Villa,10983167
+RE0451,Whitefield,1108.0,2,1,Independent House,7081129
+RE0452,Marathahalli,1186.0,2,2,Apartment,6970054
+RE0453,Whitefield,1393.0,5,4,Apartment,8341149
+RE0454,HSR Layout,609.0,3,3,Apartment,3906273
+RE0455,Indiranagar,1112.0,2,1,Villa,11531930
+RE0456,Electronic City,564.0,2,3,Independent House,2446239
+RE0457,Indiranagar,837.0,2,1,Independent House,8027048
+RE0458,Yelahanka,1433.0,1,2,Independent House,6531606
+RE0459,Whitefield,1253.0,4,4,Apartment,7700443
+RE0460,Marathahalli,1208.0,3,4,Apartment,6482413
+RE0461,Electronic City,1060.0,1,1,Apartment,4604477
+RE0462,JP Nagar,1415.0,4,3,Apartment,8041047
+RE0463,HSR Layout,1942.0,4,5,Apartment,13893001
+RE0464,JP Nagar,1614.0,4,4,Apartment,9573588
+RE0465,Whitefield,2106.0,6,6,Independent House,12546280
+RE0466,Sarjapur Road,1655.0,4,3,Apartment,9281070
+RE0467,Whitefield,834.0,2,1,Independent House,4303198
+RE0468,Yelahanka,350.0,1,1,Independent House,1591309
+RE0469,Sarjapur Road,1155.0,4,5,Apartment,5601626
+RE0470,Marathahalli,1724.0,4,5,Apartment,10337589
+RE0471,Yelahanka,1320.0,5,5,Apartment,6283909
+RE0472,Sarjapur Road,1628.0,4,4,Apartment,8357982
+RE0473,Whitefield,1767.0,4,3,Independent House,11600100
+RE0474,Yelahanka,1259.0,3,4,Apartment,4955151
+RE0475,Sarjapur Road,1500.0,4,5,Villa,9611594
+RE0476,JP Nagar,350.0,1,1,Independent House,2185598
+RE0477,Electronic City,859.0,3,4,Apartment,3673891
+RE0478,Marathahalli,1134.0,3,3,Independent House,7614050
+RE0479,Electronic City,1286.0,4,3,Apartment,6211728
+RE0480,Marathahalli,1002.0,3,3,Villa,7511977
+RE0481,Sarjapur Road,987.0,2,1,Apartment,5426087
+RE0482,JP Nagar,1101.0,4,3,Apartment,7311185
+RE0483,Yelahanka,856.0,2,2,Apartment,3903064
+RE0484,Whitefield,506.0,1,2,Independent House,2998272
+RE0485,Electronic City,1430.0,4,5,Apartment,6634493
+RE0486,HSR Layout,452.0,1,2,Apartment,2904212
+RE0487,JP Nagar,1073.0,2,2,Apartment,6184438
+RE0488,Sarjapur Road,1268.0,2,2,Independent House,7269486
+RE0489,Yelahanka,458.0,1,1,Apartment,1906892
+RE0490,Yelahanka,771.0,3,4,Apartment,3182917
+RE0491,Whitefield,1719.0,3,3,Independent House,9995543
+RE0492,Indiranagar,368.0,1,1,Independent House,3116165
+RE0493,Sarjapur Road,1626.0,5,4,Apartment,9905763
+RE0494,HSR Layout,510.0,2,2,Apartment,3679474
+RE0495,JP Nagar,747.0,1,1,Independent House,4445861
+RE0496,Electronic City,1179.0,3,2,Villa,6802376
+RE0497,Indiranagar,2243.0,5,4,Independent House,23509617
+RE0498,JP Nagar,925.0,2,3,Independent House,6487777
+RE0499,Indiranagar,1187.0,4,5,Apartment,10082771
+RE0500,JP Nagar,621.0,1,1,Apartment,3084314
+RE0004,HSR Layout,747.0,2,1,Apartment,5160552
+RE0009,Yelahanka,658.0,2,2,Independent House,3419133
