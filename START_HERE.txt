@@ -2,9 +2,9 @@ REAL ESTATE PRICE ANALYSIS — START HERE
 
 1. Extract this ZIP.
 2. Open the RealEstatePriceAnalysis folder in VS Code.
-3. Follow README.md exactly.
-4. The included CSV is synthetic demo data. Replace it with a cited real Kaggle dataset before final submission.
-5. Run the three pipeline commands, then python backend/app.py.
-6. Open http://127.0.0.1:5000 in your browser.
+3. Follow README.md.
+4. The raw data is the Kaggle Bengaluru House Price Data CSV, not synthetic demonstration data.
+5. Run the three pipeline commands to regenerate the cleaned CSV, SQLite database and charts.
+6. Run python backend/app.py and open http://127.0.0.1:5000.
 
-A ready-to-edit PowerPoint is supplied separately.
+The source dataset and its attribution are documented in README.md and docs/project_report.md.

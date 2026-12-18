@@ -45,8 +45,8 @@ def api_insights():
     return jsonify({
         "by_location": query_db("""SELECT location, ROUND(AVG(price_inr),0) avg_price
                                    FROM properties GROUP BY location ORDER BY avg_price DESC"""),
-        "by_type": query_db("""SELECT property_type, ROUND(AVG(price_inr),0) avg_price
-                               FROM properties GROUP BY property_type""")
+        "by_area_type": query_db("""SELECT area_type, ROUND(AVG(price_inr),0) avg_price
+                                    FROM properties GROUP BY area_type""")
     })
 
 if __name__ == "__main__":

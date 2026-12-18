@@ -1,100 +1,125 @@
 from pathlib import Path
+import re
 import pandas as pd
 import numpy as np
-import re
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "dataset" / "real_estate_raw.csv"
 OUTPUT = ROOT / "dataset" / "real_estate_cleaned.csv"
+REPORT = ROOT / "docs" / "data_cleaning_summary.md"
 
-def first_existing(df, choices):
-    for col in choices:
-        if col in df.columns:
-            return col
-    return None
+# Convert the unit expressions present in the Bengaluru Kaggle dataset to sq ft.
+SQFT_FACTORS = {
+    "sq meter": 10.7639104167,
+    "sq meters": 10.7639104167,
+    "sq. meter": 10.7639104167,
+    "sq. meters": 10.7639104167,
+    "square meter": 10.7639104167,
+    "sq yard": 9.0,
+    "sq yards": 9.0,
+    "sq. yard": 9.0,
+    "sq. yards": 9.0,
+    "square yard": 9.0,
+    "acre": 43560.0,
+    "acres": 43560.0,
+    "cent": 435.6,
+    "cents": 435.6,
+    "guntha": 1089.0,
+    "perch": 272.25,
+    "ground": 2400.0,
+}
+
 
 def sqft_to_number(value):
-    """Convert values such as 1000, '1000 - 1200', or '1,200' to a number."""
+    """Parse plain sqft values, ranges, and explicitly named area units."""
     if pd.isna(value):
         return np.nan
-    s = str(value).replace(",", "").strip()
-    nums = re.findall(r"\d+(?:\.\d+)?", s)
-    if not nums:
+    s = str(value).strip().lower().replace(",", "")
+    # Ranges in this dataset are expressed in square feet; use their midpoint.
+    range_match = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*[-–]\s*(\d+(?:\.\d+)?)\s*", s)
+    if range_match:
+        return (float(range_match.group(1)) + float(range_match.group(2))) / 2
+
+    match = re.fullmatch(r"\s*(\d+(?:\.\d+)?)\s*(.*?)\s*", s)
+    if match:
+        amount = float(match.group(1))
+        unit = match.group(2).strip()
+        if not unit or unit in {"sqft", "sq ft", "square feet", "square foot"}:
+            return amount
+        for label, factor in SQFT_FACTORS.items():
+            if unit == label:
+                return amount * factor
         return np.nan
-    vals = [float(x) for x in nums[:2]]
-    return sum(vals) / len(vals)
+    return np.nan
+
 
 def clean_data():
+    if not SOURCE.exists():
+        raise FileNotFoundError(f"Raw dataset not found: {SOURCE}")
+
     df = pd.read_csv(SOURCE)
-    # Map common Bengaluru House Data/Kaggle column names to project names.
-    area_col = first_existing(df, ["area_sqft", "total_sqft", "area", "square_feet"])
-    location_col = first_existing(df, ["location", "locality", "city"])
-    price_col = first_existing(df, ["price_inr", "price", "Price"])
-    room_col = first_existing(df, ["bedrooms", "bhk", "size", "rooms"])
-    bath_col = first_existing(df, ["bathrooms", "bath", "baths"])
-    type_col = first_existing(df, ["property_type", "type", "area_type"])
+    required = {"area_type", "location", "size", "total_sqft", "bath", "price"}
+    missing_columns = required - set(df.columns)
+    if missing_columns:
+        raise ValueError(f"Dataset is missing expected Kaggle columns: {sorted(missing_columns)}")
 
-    required = {"area": area_col, "location": location_col, "price": price_col}
-    missing = [name for name, col in required.items() if col is None]
-    if missing:
-        raise ValueError(f"Could not identify required columns: {missing}. Check the CSV headers.")
+    original_rows = len(df)
+    duplicate_rows = int(df.duplicated().sum())
+    df = df.drop_duplicates().copy()
 
-    out = pd.DataFrame()
-    id_col = first_existing(df, ["property_id", "id"])
-    out["property_id"] = df[id_col].astype(str) if id_col else [f"RE{i+1:05d}" for i in range(len(df))]
-    out["location"] = df[location_col].astype("string").str.strip().str.title()
-    out["area_sqft"] = df[area_col].apply(sqft_to_number)
+    out = pd.DataFrame(index=df.index)
+    out["property_id"] = [f"BLR{i:05d}" for i in range(1, len(df) + 1)]
+    out["location"] = df["location"].astype("string").str.strip().str.replace(r"\s+", " ", regex=True).str.title()
+    out["area_sqft"] = df["total_sqft"].apply(sqft_to_number)
+    out["bedrooms"] = pd.to_numeric(
+        df["size"].astype("string").str.extract(r"(\d+(?:\.\d+)?)", expand=False),
+        errors="coerce",
+    )
+    out["bathrooms"] = pd.to_numeric(df["bath"], errors="coerce")
+    # Kaggle's area_type describes the measurement basis, not the dwelling type.
+    # Keep it accurately named instead of incorrectly calling it property_type.
+    out["area_type"] = df["area_type"].astype("string").str.strip().str.replace(r"\s+", " ", regex=True)
+    out["price_inr"] = pd.to_numeric(df["price"], errors="coerce") * 100000
 
-    if room_col:
-        out["bedrooms"] = pd.to_numeric(
-            df[room_col].astype(str).str.extract(r"(\d+(?:\.\d+)?)", expand=False),
-            errors="coerce"
-        )
-    else:
-        out["bedrooms"] = np.nan
+    out["location"] = out["location"].replace("", pd.NA)
+    invalid_or_missing = out["location"].isna() | out["area_sqft"].isna() | out["price_inr"].isna()
+    out = out.loc[~invalid_or_missing].copy()
+    rows_after_required = len(out)
 
-    out["bathrooms"] = pd.to_numeric(df[bath_col], errors="coerce") if bath_col else np.nan
+    # Impute incomplete room/bath counts with the median of valid observations.
+    for col in ["bedrooms", "bathrooms"]:
+        out[col] = out[col].replace([np.inf, -np.inf], np.nan)
+        median = out[col].median()
+        out[col] = out[col].fillna(median if pd.notna(median) else 0)
 
-    if type_col:
-        raw_type = df[type_col].astype("string").str.strip().str.lower()
-        def normalize_type(v):
-            if pd.isna(v): return np.nan
-            if "villa" in v: return "Villa"
-            if "plot" in v or "independent" in v or "house" in v: return "Independent House"
-            return "Apartment"
-        out["property_type"] = raw_type.map(normalize_type)
-    else:
-        out["property_type"] = "Apartment"
-
-    # Bengaluru House Data commonly expresses price in lakh rupees.
-    price = pd.to_numeric(df[price_col], errors="coerce")
-    if price_col == "price_inr":
-        out["price_inr"] = price
-    else:
-        out["price_inr"] = price * 100000
-
-    out = out.drop_duplicates()
-    for col in ["area_sqft", "bedrooms", "bathrooms", "price_inr"]:
-        out[col] = pd.to_numeric(out[col], errors="coerce")
-        if out[col].notna().any():
-            out[col] = out[col].fillna(out[col].median())
-    for col in ["location", "property_type"]:
-        if out[col].notna().any():
-            out[col] = out[col].fillna(out[col].mode().iloc[0])
-    out = out.dropna(subset=["location", "area_sqft", "price_inr"])
-    out = out[(out["area_sqft"] > 0) & (out["price_inr"] > 0)]
+    out["area_type"] = out["area_type"].fillna(out["area_type"].mode().iloc[0])
+    out = out[(out["area_sqft"] > 0) & (out["price_inr"] > 0)].copy()
+    # IQR winsorization retains records while limiting extreme area/price influence.
+    outlier_caps = {}
     for col in ["area_sqft", "price_inr"]:
         q1, q3 = out[col].quantile([0.25, 0.75])
         iqr = q3 - q1
-        if iqr > 0:
-            out[col] = out[col].clip(q1 - 1.5 * iqr, q3 + 1.5 * iqr)
-    out["bedrooms"] = out["bedrooms"].fillna(0).astype(int)
-    out["bathrooms"] = out["bathrooms"].fillna(0)
+        lower, upper = q1 - 1.5 * iqr, q3 + 1.5 * iqr
+        count = int(((out[col] < lower) | (out[col] > upper)).sum())
+        out[col] = out[col].clip(lower, upper)
+        outlier_caps[col] = {"lower": lower, "upper": upper, "capped": count}
+
+    out["bedrooms"] = out["bedrooms"].round().astype(int)
+    out["bathrooms"] = out["bathrooms"].round(1)
     out["location_code"] = out["location"].astype("category").cat.codes
-    out["property_type_code"] = out["property_type"].astype("category").cat.codes
+    out["area_type_code"] = out["area_type"].astype("category").cat.codes
+    out = out.reset_index(drop=True)
     out.to_csv(OUTPUT, index=False)
-    print(f"Saved {len(out)} cleaned rows to {OUTPUT}")
+
+    report = f'''# Kaggle Bengaluru House Price Data — Cleaning Summary\n\n\
+- Original rows: **{original_rows:,}**\n- Exact duplicate rows removed: **{duplicate_rows:,}**\n- Rows removed for missing location, unparseable area, or invalid price: **{len(df.drop_duplicates()) - rows_after_required:,}**\n- Rows in cleaned dataset: **{len(out):,}**\n- Original columns: **{len(df.columns)}**\n- Cleaned columns: `property_id`, `location`, `area_sqft`, `bedrooms`, `bathrooms`, `area_type`, `price_inr`, `location_code`, `area_type_code`.\n\n## Cleaning operations\n\n1. Removed exact duplicate records.\n2. Standardized location whitespace and capitalization.\n3. Converted `total_sqft` numeric values and ranges to square feet; converted explicitly labelled square metres, square yards, acres, cents, guntha, perch, and grounds to square feet.\n4. Extracted bedroom counts from values such as `2 BHK` and `4 Bedroom`.\n5. Converted Kaggle `price` values from lakh rupees to INR (`price × 100,000`).\n6. Imputed missing bedroom and bathroom counts using their medians; imputed missing `area_type` using its mode.\n7. Removed records with missing location, unparseable/non-positive area, or invalid/non-positive price.\n8. Applied IQR-based capping to area and price outliers, retaining the records.\n9. Encoded location and area type as integer category codes.\n\n## Outlier caps\n\n| Field | Lower bound | Upper bound | Values capped |\n|---|---:|---:|---:|\n| Area (sq ft) | {outlier_caps['area_sqft']['lower']:.2f} | {outlier_caps['area_sqft']['upper']:.2f} | {outlier_caps['area_sqft']['capped']:,} |\n| Price (INR) | {outlier_caps['price_inr']['lower']:.2f} | {outlier_caps['price_inr']['upper']:.2f} | {outlier_caps['price_inr']['capped']:,} |\n\n**Important:** Kaggle's `area_type` describes the area measurement category (Super built-up Area, Built-up Area, Plot Area, Carpet Area), not the actual dwelling type. The dashboard labels this field accurately as *Area type*.\n'''
+    REPORT.write_text(report, encoding="utf-8")
+    print(f"Original rows: {original_rows:,}")
+    print(f"Exact duplicates removed: {duplicate_rows:,}")
+    print(f"Rows removed for required-field issues: {len(df.drop_duplicates()) - rows_after_required:,}")
+    print(f"Saved {len(out):,} cleaned rows to {OUTPUT}")
     return out
+
 
 if __name__ == "__main__":
     clean_data()

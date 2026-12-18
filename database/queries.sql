@@ -2,17 +2,17 @@
 SELECT COUNT(*) AS total_properties, ROUND(AVG(price_inr), 0) AS average_price
 FROM properties;
 
--- 2. Average price by location
+-- 2. Average price by location (locations with at least 10 listings)
 SELECT location, ROUND(AVG(price_inr), 0) AS avg_price, COUNT(*) AS property_count
-FROM properties GROUP BY location ORDER BY avg_price DESC;
+FROM properties GROUP BY location HAVING COUNT(*) >= 10 ORDER BY avg_price DESC;
 
--- 3. Most expensive properties
-SELECT property_id, location, area_sqft, bedrooms, property_type, price_inr
+-- 3. Most expensive properties after documented IQR capping
+SELECT property_id, location, area_sqft, bedrooms, area_type, price_inr
 FROM properties ORDER BY price_inr DESC LIMIT 10;
 
--- 4. Average price by property type
-SELECT property_type, ROUND(AVG(price_inr), 0) AS avg_price, COUNT(*) AS count
-FROM properties GROUP BY property_type ORDER BY avg_price DESC;
+-- 4. Average price by area measurement type
+SELECT area_type, ROUND(AVG(price_inr), 0) AS avg_price, COUNT(*) AS count
+FROM properties GROUP BY area_type ORDER BY avg_price DESC;
 
 -- 5. Properties with at least 3 bedrooms
 SELECT property_id, location, bedrooms, area_sqft, price_inr
